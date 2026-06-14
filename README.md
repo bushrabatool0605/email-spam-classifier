@@ -57,6 +57,7 @@ streamlit run app.py
 Live Demo
 
 https://email-spam-classifier0.streamlit.app/
- Author
+
+Author
 
 Bushra Batool
