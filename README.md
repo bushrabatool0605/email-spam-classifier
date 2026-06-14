@@ -24,6 +24,7 @@ Email-Spam-Classifier/
 │── app.py
 │── NBmodel.pkl
 │── features_names.pkl
+│── notebook.ipynb
 │── requirements.txt
 │── README.md
 ```
@@ -55,8 +56,7 @@ streamlit run app.py
 
 Live Demo
 
-Add your Streamlit Cloud deployment link here.
-
+https://email-spam-classifier0.streamlit.app/
  Author
 
 Bushra Batool
